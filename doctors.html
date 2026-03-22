@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurora Dental - Лікарі</title>
+        <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <style>
+      .filter-bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: var(--space-12);
+        flex-wrap: wrap;
+        gap: var(--space-6);
+        padding: var(--space-4) var(--space-6);
+        background: var(--color-white-mute);
+        border-radius: var(--radius-2xl);
+        border: 1px solid var(--color-gray-200);
+      }
+      .filter-selects {
+        display: flex;
+        gap: var(--space-4);
+      }
+      .filter-select {
+        padding: var(--space-3) var(--space-6);
+        padding-right: var(--space-8);
+        border: 1px solid var(--color-gray-200);
+        border-radius: var(--radius-full);
+        background-color: var(--color-white);
+        font-size: var(--text-sm);
+        font-weight: 500;
+        color: var(--color-text);
+        cursor: pointer;
+        transition: all var(--transition-fast);
+        appearance: none;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23a1a1aa' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 12px center;
+      }
+      .filter-select:hover {
+        border-color: var(--color-gold);
+        box-shadow: 0 0 0 3px rgba(201, 169, 110, 0.1);
+      }
+      .filter-select:focus {
+        outline: none;
+        border-color: var(--color-gold);
+        box-shadow: 0 0 0 3px rgba(201, 169, 110, 0.15);
+      }
+      .filter-tabs {
+        display: flex;
+        background-color: var(--color-white);
+        border: 1px solid var(--color-gray-200);
+        border-radius: var(--radius-full);
+        overflow: hidden;
+        box-shadow: var(--shadow-sm);
+      }
+      .filter-tab {
+        padding: var(--space-3) var(--space-8);
+        font-size: var(--text-sm);
+        font-weight: 500;
+        background: transparent;
+        transition: all var(--transition-fast);
+        cursor: pointer;
+        color: var(--color-gray-500);
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+      }
+      .filter-tab:hover {
+        color: var(--color-gold-dark);
+        background-color: rgba(201, 169, 110, 0.05);
+      }
+      .filter-tab.active {
+        background: linear-gradient(135deg, var(--color-black) 0%, var(--color-black-light) 100%);
+        color: var(--color-gold-light);
+        font-weight: 600;
+      }
+      .doctor-card img {
+        height: 400px;
+        width: 100%;
+        object-fit: contain;
+        background-color: var(--color-surface);
+        border-bottom: 1px solid var(--color-gray-100);
+      }
+      .doctor-card {
+        background-color: transparent;
+        border: none;
+        box-shadow: none;
+      }
+      .doctor-card:hover {
+        transform: none;
+        box-shadow: none;
+      }
+      .doctor-card img {
+        transition: transform var(--transition-normal);
+      }
+      .doctor-card:hover img {
+        transform: scale(1.02);
+      }
+    </style>
+  </head>
+  <body class="pt-24 min-h-screen">
+    <!-- Page Load Curtain -->
+    <div class="page-curtain"><span class="curtain-logo">AURORA DENTAL</span></div>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+    <!-- Navbar -->
+    <nav class="navbar" style="background-color: var(--color-black)">
+      <div class="container">
+        <a
+          href="index.html"
+          class="nav-logo"
+          style="display: flex; align-items: center"
+        >
+          <svg width="28" height="28" viewBox="0 0 64 64" style="margin-right: 8px">
+            <defs>
+              <linearGradient id="logoGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#e8d5b0" />
+                <stop offset="50%" style="stop-color:#c9a96e" />
+                <stop offset="100%" style="stop-color:#b8935a" />
+              </linearGradient>
+            </defs>
+            <path d="M32 6c-7 0-11.5 3.5-13.5 7s-2.8 8-2.2 12.5c.6 4.5 1.8 9 3 13.5s2.3 9 4 12.5c1.2 2.5 2.8 4.5 4.5 5.5 1.2.7 2.8.4 3.7-1 .6-1 1-2.5 1.5-4.5.5 2 .9 3.5 1.5 4.5.9 1.4 2.5 1.7 3.7 1 1.7-1 3.3-3 4.5-5.5 1.7-3.5 2.8-8 4-12.5s2.4-9 3-13.5c.6-4.5-.2-9-2.2-12.5S39 6 32 6z" fill="url(#logoGold)" stroke="#c9a96e" stroke-width="0.5"/>
+            <path d="M25 32c2-1.8 4.5-2.5 7-2.5s5 .7 7 2.5" fill="none" stroke="#b8935a" stroke-width="1" opacity=".5"/>
+          </svg>
+          Aurora Dental
+        </a>
+        <div class="nav-links">
+          <a href="index.html#about" class="nav-link">Про нас</a>
+          <a href="services.html" class="nav-link">Послуги</a>
+          <a href="doctors.html" class="nav-link">Лікарі</a>
+          <a href="pricing.html" class="nav-link">Ціни</a>
+          <a href="contacts.html" class="nav-link">Контакти</a>
+          <a
+            href="tel:+380988880990"
+            class="nav-link"
+            style="color: var(--color-white)"
+            ><svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              style="
+                margin-right: 6px;
+                display: inline-block;
+                vertical-align: text-bottom;
+              "
+            >
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+              /></svg
+            >+38 098 888 09 90</a
+          >
+        </div>
+        <button class="mobile-menu-btn block lg:hidden" aria-label="Menu">
+          <svg
+            width="24"
+            height="24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <main class="container py-16">
+      <h1 class="section-title text-left mb-8 reveal" data-i18n="doctors.title">
+        НАШІ ЛІКАРІ
+      </h1>
+
+      <div class="filter-bar reveal">
+        <div class="filter-selects">
+          <select class="filter-select" id="filterCategory">
+            <option value="all">Усі категорії</option>
+            <option value="хірург">Хірургія</option>
+            <option value="стоматолог">Стоматологія</option>
+            <option value="ортодонт">Ортодонтія</option>
+            <option value="імплантолог">Імплантологія</option>
+          </select>
+          <select class="filter-select" id="filterClinic">
+            <option value="all">Усі клініки</option>
+            <option value="golosiivskiy">Голосіївський</option>
+          </select>
+        </div>
+        <div class="filter-tabs" id="filterTabs">
+          <button class="filter-tab active" data-age="all">Усі</button>
+          <button class="filter-tab" data-age="kids">Діти</button>
+          <button class="filter-tab" data-age="adults">Дорослі</button>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8" id="doctorsGrid">
+        <div class="doctor-card reveal" data-specialty="хірург" data-age="adults" data-clinic="golosiivskiy">
+          <img src="assets/doctor_male_1.png" alt="Doctor" />
+          <div class="py-4">
+            <h3 class="font-bold text-lg mb-1">Гордійчук Ярослав Михайлович</h3>
+            <p class="text-xs text-gray-500 mb-2">
+              Власник мережі клінік Aurora Dental
+            </p>
+            <p class="text-xs text-gray-400">
+              Співвласник мережі стоматологій, лікар-хірург
+            </p>
+          </div>
+        </div>
+        <div class="doctor-card reveal reveal-delay-1" data-specialty="хірург імплантолог" data-age="adults" data-clinic="golosiivskiy">
+          <img src="assets/doctor_male_2.png" alt="Doctor" />
+          <div class="py-4">
+            <h3 class="font-bold text-lg mb-1">Оганесян Оганес Вартанович</h3>
+            <p class="text-xs text-gray-500 mb-2">Лікар-хірург, Імплантолог</p>
+          </div>
+        </div>
+        <div class="doctor-card reveal reveal-delay-2" data-specialty="стоматолог" data-age="adults kids" data-clinic="golosiivskiy">
+          <img src="assets/doctor_female_3.png" alt="Doctor" />
+          <div class="py-4">
+            <h3 class="font-bold text-lg mb-1">Бровкіна Любов Юріївна</h3>
+            <p class="text-xs text-gray-500 mb-2">Лікар-стоматолог</p>
+          </div>
+        </div>
+        <div class="doctor-card reveal reveal-delay-3" data-specialty="ортодонт" data-age="adults kids" data-clinic="golosiivskiy">
+          <img src="assets/doctor_male_3.png" alt="Doctor" />
+          <div class="py-4">
+            <h3 class="font-bold text-lg mb-1">
+              Антоненко Андрій Володимирович
+            </h3>
+            <p class="text-xs text-gray-500 mb-2">Ортодонт</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- No results message -->
+      <div id="noResults" style="display:none; text-align:center; padding:3rem 0; color:var(--color-gray-400)">
+        <p style="font-size:var(--text-lg)">За вашим запитом лікарів не знайдено</p>
+        <p style="font-size:var(--text-sm); margin-top:0.5rem">Спробуйте змінити параметри фільтра</p>
+      </div>
+    </main>
+
+    <!-- Partial Footer Include (Inline for static HTML) -->
+    <footer class="footer mt-auto">
+      <div class="container footer-grid">
+        <div class="reveal">
+          <a
+            href="index.html"
+            class="nav-logo"
+            style="
+              color: white;
+              margin-bottom: 1rem;
+              display: flex;
+              align-items: center;
+            "
+          >
+            <svg width="28" height="28" viewBox="0 0 64 64" style="margin-right: 8px">
+                <defs>
+                  <linearGradient id="logoGoldF" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#e8d5b0" />
+                    <stop offset="50%" style="stop-color:#c9a96e" />
+                    <stop offset="100%" style="stop-color:#b8935a" />
+                  </linearGradient>
+                </defs>
+                <path d="M32 6c-7 0-11.5 3.5-13.5 7s-2.8 8-2.2 12.5c.6 4.5 1.8 9 3 13.5s2.3 9 4 12.5c1.2 2.5 2.8 4.5 4.5 5.5 1.2.7 2.8.4 3.7-1 .6-1 1-2.5 1.5-4.5.5 2 .9 3.5 1.5 4.5.9 1.4 2.5 1.7 3.7 1 1.7-1 3.3-3 4.5-5.5 1.7-3.5 2.8-8 4-12.5s2.4-9 3-13.5c.6-4.5-.2-9-2.2-12.5S39 6 32 6z" fill="url(#logoGoldF)" stroke="#c9a96e" stroke-width="0.5"/>
+                <path d="M25 32c2-1.8 4.5-2.5 7-2.5s5 .7 7 2.5" fill="none" stroke="#b8935a" stroke-width="1" opacity=".5"/>
+              </svg>
+            Aurora Dental
+          </a>
+          <p class="text-sm text-gray-500 mb-6">
+            Стоматологія Aurora Dental у Києві
+          </p>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <h4 class="footer-title">Наша клініка</h4>
+          <div class="footer-nav">
+            <a href="index.html#about">Про нас</a>
+            <a href="pricing.html">Ціни</a>
+            <a href="doctors.html">Лікарі</a>
+            <a href="services.html">Послуги</a>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-2">
+          <h4 class="footer-title">Контакти</h4>
+          <div class="footer-nav">
+            <a href="tel:+380988880990"
+              ><svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                style="
+                  margin-right: 6px;
+                  display: inline-block;
+                  vertical-align: text-bottom;
+                "
+              >
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                /></svg
+              >+38 098 888 09 90</a
+            >
+          </div>
+          <h4 class="footer-title mt-6">Часи роботи</h4>
+          <p class="text-sm text-gray-300">Пн - Пт: 09:00 - 19:00</p>
+          <p class="text-sm text-gray-300">Сб - Нд: 09:00 - 19:00</p>
+        </div>
+        <div class="reveal reveal-delay-3">
+          <h4 class="footer-title">Адреса клініки</h4>
+          <p class="text-sm text-gray-300 mb-1">
+            Стоматологія Aurora Dental у Києві
+          </p>
+          <p class="text-sm text-gray-300">(Голосіївський проспект, 76)</p>
+        </div>
+      </div>
+      <div class="container footer-bottom reveal">
+        © 2026. Всі права захищені
+      </div>
+    </footer>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/gsap-animations.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const grid = document.getElementById('doctorsGrid');
+        const cards = grid.querySelectorAll('.doctor-card');
+        const tabs = document.querySelectorAll('#filterTabs .filter-tab');
+        const catSelect = document.getElementById('filterCategory');
+        const clinicSelect = document.getElementById('filterClinic');
+        const noResults = document.getElementById('noResults');
+
+        let activeAge = 'all';
+
+        function filterDoctors() {
+          const category = catSelect.value;
+          const clinic = clinicSelect.value;
+          let visibleCount = 0;
+
+          cards.forEach((card, i) => {
+            const cardSpec = card.dataset.specialty || '';
+            const cardAge = card.dataset.age || '';
+            const cardClinic = card.dataset.clinic || '';
+
+            const matchCategory = category === 'all' || cardSpec.includes(category);
+            const matchAge = activeAge === 'all' || cardAge.includes(activeAge);
+            const matchClinic = clinic === 'all' || cardClinic.includes(clinic);
+
+            if (matchCategory && matchAge && matchClinic) {
+              gsap.to(card, {
+                opacity: 1,
+                scale: 1,
+                y: 0,
+                duration: 0.4,
+                delay: visibleCount * 0.08,
+                ease: 'power2.out',
+                onStart: () => { card.style.display = ''; }
+              });
+              visibleCount++;
+            } else {
+              gsap.to(card, {
+                opacity: 0,
+                scale: 0.95,
+                y: 20,
+                duration: 0.3,
+                ease: 'power2.in',
+                onComplete: () => { card.style.display = 'none'; }
+              });
+            }
+          });
+
+          noResults.style.display = visibleCount === 0 ? 'block' : 'none';
+        }
+
+        // Tab click
+        tabs.forEach(tab => {
+          tab.addEventListener('click', () => {
+            tabs.forEach(t => t.classList.remove('active'));
+            tab.classList.add('active');
+            activeAge = tab.dataset.age;
+            filterDoctors();
+          });
+        });
+
+        // Select change
+        catSelect.addEventListener('change', filterDoctors);
+        clinicSelect.addEventListener('change', filterDoctors);
+      });
+    </script>
+  </body>
+</html>

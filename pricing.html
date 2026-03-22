@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurora Dental - Ціни</title>
+        <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+  </head>
+  <body class="bg-light pt-24 min-h-screen">
+    <!-- Page Load Curtain -->
+    <div class="page-curtain"><span class="curtain-logo">AURORA DENTAL</span></div>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+    <nav class="navbar" style="background-color: var(--color-black)">
+      <div class="container">
+        <a
+          href="index.html"
+          class="nav-logo"
+          style="display: flex; align-items: center"
+        >
+          <svg width="28" height="28" viewBox="0 0 64 64" style="margin-right: 8px">
+            <defs>
+              <linearGradient id="logoGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#e8d5b0" />
+                <stop offset="50%" style="stop-color:#c9a96e" />
+                <stop offset="100%" style="stop-color:#b8935a" />
+              </linearGradient>
+            </defs>
+            <path d="M32 6c-7 0-11.5 3.5-13.5 7s-2.8 8-2.2 12.5c.6 4.5 1.8 9 3 13.5s2.3 9 4 12.5c1.2 2.5 2.8 4.5 4.5 5.5 1.2.7 2.8.4 3.7-1 .6-1 1-2.5 1.5-4.5.5 2 .9 3.5 1.5 4.5.9 1.4 2.5 1.7 3.7 1 1.7-1 3.3-3 4.5-5.5 1.7-3.5 2.8-8 4-12.5s2.4-9 3-13.5c.6-4.5-.2-9-2.2-12.5S39 6 32 6z" fill="url(#logoGold)" stroke="#c9a96e" stroke-width="0.5"/>
+            <path d="M25 32c2-1.8 4.5-2.5 7-2.5s5 .7 7 2.5" fill="none" stroke="#b8935a" stroke-width="1" opacity=".5"/>
+          </svg>
+          Aurora Dental
+        </a>
+        <div class="nav-links">
+          <a href="index.html#about" class="nav-link">Про нас</a>
+          <a href="services.html" class="nav-link">Послуги</a>
+          <a href="doctors.html" class="nav-link">Лікарі</a>
+          <a href="pricing.html" class="nav-link">Ціни</a>
+          <a href="contacts.html" class="nav-link">Контакти</a>
+          <a
+            href="tel:+380988880990"
+            class="nav-link"
+            style="color: var(--color-white)"
+            ><svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              style="
+                margin-right: 6px;
+                display: inline-block;
+                vertical-align: text-bottom;
+              "
+            >
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+              /></svg
+            >+38 098 888 09 90</a
+          >
+        </div>
+        <button class="mobile-menu-btn block lg:hidden" aria-label="Menu">
+          <svg
+            width="24"
+            height="24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <main class="container py-16">
+      <div class="text-center mb-16 reveal">
+        <h1 class="section-title mb-4" data-i18n="pricing.title">
+          ПОСЛУГИ ТА ЦІНИ
+        </h1>
+        <p class="text-gray-500" data-i18n="pricing.subtitle">
+          Ознайомтесь з нашими цінами
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 gap-12 max-w-4xl mx-auto">
+        <div class="card p-8 reveal">
+          <h3
+            class="text-sm font-bold tracking-wider mb-6 pb-2 border-b"
+            data-i18n="pricing.categories.consult"
+          >
+            КОНСУЛЬТАЦІЯ ТА ОГЛЯД
+          </h3>
+          <div
+            class="price-row"
+            style="
+              display: flex;
+              justify-content: space-between;
+              padding: 1rem 0;
+              border-bottom: 1px dashed var(--color-gray-200);
+            "
+          >
+            <span
+              class="text-sm text-gray-800"
+              data-i18n="pricing.items.primary"
+              >Консультація лікаря</span
+            >
+            <span class="font-bold">400 грн</span>
+          </div>
+          <div
+            class="price-row"
+            style="
+              display: flex;
+              justify-content: space-between;
+              padding: 1rem 0;
+              border-bottom: 1px dashed var(--color-gray-200);
+            "
+          >
+            <span class="text-sm text-gray-800" data-i18n="pricing.items.xray"
+              >Прицільний знімок</span
+            >
+            <span class="font-bold">250 грн</span>
+          </div>
+          <div
+            class="price-row"
+            style="
+              display: flex;
+              justify-content: space-between;
+              padding: 1rem 0;
+            "
+          >
+            <span
+              class="text-sm text-gray-800"
+              data-i18n="pricing.items.anesthesia"
+              >Анестезія</span
+            >
+            <span class="font-bold">300 грн</span>
+          </div>
+        </div>
+
+        <div class="card p-8 reveal reveal-delay-1">
+          <h3
+            class="text-sm font-bold tracking-wider mb-6 pb-2 border-b"
+            data-i18n="pricing.categories.teeth"
+          >
+            ЛІКУВАННЯ КАРІЄСУ
+          </h3>
+          <div
+            class="price-row"
+            style="
+              display: flex;
+              justify-content: space-between;
+              padding: 1rem 0;
+              border-bottom: 1px dashed var(--color-gray-200);
+            "
+          >
+            <span class="text-sm text-gray-800" data-i18n="pricing.items.seal"
+              >Фотополімерна пломба</span
+            >
+            <span class="font-bold"
+              ><span data-i18n="pricing.from">від</span> 1400 грн</span
+            >
+          </div>
+          <div
+            class="price-row"
+            style="
+              display: flex;
+              justify-content: space-between;
+              padding: 1rem 0;
+              border-bottom: 1px dashed var(--color-gray-200);
+            "
+          >
+            <span class="text-sm text-gray-800" data-i18n="pricing.items.canal"
+              >Лікування кореневого каналу</span
+            >
+            <span class="font-bold"
+              ><span data-i18n="pricing.from">від</span> 2500 грн</span
+            >
+          </div>
+          <div
+            class="price-row"
+            style="
+              display: flex;
+              justify-content: space-between;
+              padding: 1rem 0;
+            "
+          >
+            <span
+              class="text-sm text-gray-800"
+              data-i18n="services.items.restoration"
+              >Художня реставрація</span
+            >
+            <span class="font-bold"
+              ><span data-i18n="pricing.from">від</span> 2500 грн</span
+            >
+          </div>
+        </div>
+
+        <div class="card p-8 reveal">
+          <h3
+            class="text-sm font-bold tracking-wider mb-6 pb-2 border-b"
+            data-i18n="pricing.categories.hygiene"
+          >
+            ПРОФЕСІЙНА ГІГІЄНА
+          </h3>
+          <div
+            class="price-row"
+            style="
+              display: flex;
+              justify-content: space-between;
+              padding: 1rem 0;
+              border-bottom: 1px dashed var(--color-gray-200);
+            "
+          >
+            <span
+              class="text-sm text-gray-800"
+              data-i18n="pricing.items.cleaning"
+              >Комплексна професійна гігієна</span
+            >
+            <span class="font-bold">1800 грн</span>
+          </div>
+          <div
+            class="price-row"
+            style="
+              display: flex;
+              justify-content: space-between;
+              padding: 1rem 0;
+            "
+          >
+            <span
+              class="text-sm text-gray-800"
+              data-i18n="pricing.items.whitening"
+              >Відбілювання зубів</span
+            >
+            <span class="font-bold"
+              ><span data-i18n="pricing.from">від</span> 4500 грн</span
+            >
+          </div>
+        </div>
+
+        <div class="card p-8 reveal reveal-delay-1">
+          <h3
+            class="text-sm font-bold tracking-wider mb-6 pb-2 border-b"
+            data-i18n="services.items.implants"
+          >
+            ІМПЛАНТАЦІЯ
+          </h3>
+          <div
+            class="price-row"
+            style="
+              display: flex;
+              justify-content: space-between;
+              padding: 1rem 0;
+              border-bottom: 1px dashed var(--color-gray-200);
+            "
+          >
+            <span class="text-sm text-gray-800"
+              >Встановлення імплантату Осстем</span
+            >
+            <span class="font-bold">12 000 грн</span>
+          </div>
+          <div
+            class="price-row"
+            style="
+              display: flex;
+              justify-content: space-between;
+              padding: 1rem 0;
+            "
+          >
+            <span class="text-sm text-gray-800"
+              >Встановлення імплантату Штрауман</span
+            >
+            <span class="font-bold">28 000 грн</span>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Partial Footer Include (Inline for static HTML) -->
+    <footer class="footer mt-auto">
+      <div class="container footer-grid">
+        <div class="reveal">
+          <a
+            href="index.html"
+            class="nav-logo"
+            style="
+              color: white;
+              margin-bottom: 1rem;
+              display: flex;
+              align-items: center;
+            "
+          >
+            <svg width="28" height="28" viewBox="0 0 64 64" style="margin-right: 8px">
+                <defs>
+                  <linearGradient id="logoGoldF" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#e8d5b0" />
+                    <stop offset="50%" style="stop-color:#c9a96e" />
+                    <stop offset="100%" style="stop-color:#b8935a" />
+                  </linearGradient>
+                </defs>
+                <path d="M32 6c-7 0-11.5 3.5-13.5 7s-2.8 8-2.2 12.5c.6 4.5 1.8 9 3 13.5s2.3 9 4 12.5c1.2 2.5 2.8 4.5 4.5 5.5 1.2.7 2.8.4 3.7-1 .6-1 1-2.5 1.5-4.5.5 2 .9 3.5 1.5 4.5.9 1.4 2.5 1.7 3.7 1 1.7-1 3.3-3 4.5-5.5 1.7-3.5 2.8-8 4-12.5s2.4-9 3-13.5c.6-4.5-.2-9-2.2-12.5S39 6 32 6z" fill="url(#logoGoldF)" stroke="#c9a96e" stroke-width="0.5"/>
+                <path d="M25 32c2-1.8 4.5-2.5 7-2.5s5 .7 7 2.5" fill="none" stroke="#b8935a" stroke-width="1" opacity=".5"/>
+              </svg>
+            Aurora Dental
+          </a>
+          <p class="text-sm text-gray-500 mb-6">
+            Стоматологія Aurora Dental у Києві
+          </p>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <h4 class="footer-title">Наша клініка</h4>
+          <div class="footer-nav">
+            <a href="index.html#about">Про нас</a>
+            <a href="pricing.html">Ціни</a>
+            <a href="doctors.html">Лікарі</a>
+            <a href="services.html">Послуги</a>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-2">
+          <h4 class="footer-title">Контакти</h4>
+          <div class="footer-nav">
+            <a href="tel:+380988880990"
+              ><svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                style="
+                  margin-right: 6px;
+                  display: inline-block;
+                  vertical-align: text-bottom;
+                "
+              >
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                /></svg
+              >+38 098 888 09 90</a
+            >
+          </div>
+          <h4 class="footer-title mt-6">Часи роботи</h4>
+          <p class="text-sm text-gray-300">Пн - Пт: 09:00 - 19:00</p>
+          <p class="text-sm text-gray-300">Сб - Нд: 09:00 - 19:00</p>
+        </div>
+        <div class="reveal reveal-delay-3">
+          <h4 class="footer-title">Адреса клініки</h4>
+          <p class="text-sm text-gray-300 mb-1">
+            Стоматологія Aurora Dental у Києві
+          </p>
+          <p class="text-sm text-gray-300">(Голосіївський проспект, 76)</p>
+        </div>
+      </div>
+      <div class="container footer-bottom reveal">
+        © 2026. Всі права захищені
+      </div>
+    </footer>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/gsap-animations.js"></script>
+  </body>
+</html>

@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurora Dental - Лікування карієсу</title>
+        <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <style>
+      .breadcrumb {
+        padding: var(--space-8) 0;
+        font-size: var(--text-xs);
+        color: var(--color-gray-400);
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+      }
+      .breadcrumb a {
+        color: var(--color-gray-400);
+        transition: color var(--transition-fast);
+      }
+      .breadcrumb a:hover {
+        color: var(--color-black);
+      }
+      .service-content h2 {
+        font-size: var(--text-3xl);
+        margin-top: var(--space-12);
+        margin-bottom: var(--space-6);
+        font-weight: 400;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+      }
+      .service-content h3 {
+        font-size: var(--text-xl);
+        margin-top: var(--space-10);
+        margin-bottom: var(--space-4);
+        font-weight: 600;
+      }
+      .service-content p {
+        color: var(--color-gray-500);
+        line-height: 1.8;
+        margin-bottom: var(--space-6);
+        font-size: var(--text-base);
+      }
+      .service-content ul {
+        margin-bottom: var(--space-8);
+        padding-left: var(--space-6);
+      }
+      .service-content li {
+        color: var(--color-gray-500);
+        margin-bottom: var(--space-3);
+        position: relative;
+      }
+      .service-content li::before {
+        content: "•";
+        position: absolute;
+        left: -1.2rem;
+        color: var(--color-black);
+      }
+      .price-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: var(--space-8) 0;
+      }
+      .price-table tr {
+        border-bottom: 1px solid var(--color-gray-100);
+      }
+      .price-table tr:nth-child(even) {
+        background-color: #f8fbff;
+      }
+      .price-table td {
+        padding: var(--space-4) var(--space-6);
+        font-size: var(--text-sm);
+      }
+      .price-table td:last-child {
+        text-align: right;
+        font-weight: 700;
+        white-space: nowrap;
+      }
+      .doctor-mini-card {
+        text-align: left;
+      }
+      .doctor-mini-card img {
+        width: 100%;
+        height: 480px;
+        object-fit: cover;
+        border-radius: var(--radius-md);
+        margin-bottom: var(--space-4);
+      }
+      .doctor-mini-card h4 {
+        font-size: var(--text-lg);
+        margin-bottom: var(--space-1);
+      }
+      .doctor-mini-card p {
+        font-size: var(--text-xs);
+        color: var(--color-gray-400);
+        margin-bottom: 0;
+      }
+      .consultation-cta {
+        background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('assets/hero_background_1773850653135.png');
+        background-size: cover;
+        background-position: center;
+        padding: var(--space-24) 0;
+        color: white;
+        text-align: center;
+        border-radius: var(--radius-2xl);
+        margin-top: var(--space-20);
+      }
+    </style>
+  </head>
+  <body class="bg-white">
+    <!-- Page Load Curtain -->
+    <div class="page-curtain"><span class="curtain-logo">AURORA DENTAL</span></div>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+    <!-- Navbar -->
+    <nav class="navbar" style="background-color: var(--color-black)">
+      <div class="container">
+        <a href="index.html" class="nav-logo" style="display: flex; align-items: center">
+          <svg width="28" height="28" viewBox="0 0 64 64" style="margin-right: 8px">
+            <defs>
+              <linearGradient id="logoGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#e8d5b0" />
+                <stop offset="50%" style="stop-color:#c9a96e" />
+                <stop offset="100%" style="stop-color:#b8935a" />
+              </linearGradient>
+            </defs>
+            <path d="M32 6c-7 0-11.5 3.5-13.5 7s-2.8 8-2.2 12.5c.6 4.5 1.8 9 3 13.5s2.3 9 4 12.5c1.2 2.5 2.8 4.5 4.5 5.5 1.2.7 2.8.4 3.7-1 .6-1 1-2.5 1.5-4.5.5 2 .9 3.5 1.5 4.5.9 1.4 2.5 1.7 3.7 1 1.7-1 3.3-3 4.5-5.5 1.7-3.5 2.8-8 4-12.5s2.4-9 3-13.5c.6-4.5-.2-9-2.2-12.5S39 6 32 6z" fill="url(#logoGold)" stroke="#c9a96e" stroke-width="0.5"/>
+            <path d="M25 32c2-1.8 4.5-2.5 7-2.5s5 .7 7 2.5" fill="none" stroke="#b8935a" stroke-width="1" opacity=".5"/>
+          </svg>
+          Aurora Dental
+        </a>
+        <div class="nav-links">
+          <a href="index.html#about" class="nav-link">Про нас</a>
+          <a href="services.html" class="nav-link">Послуги</a>
+          <a href="doctors.html" class="nav-link">Лікарі</a>
+          <a href="pricing.html" class="nav-link">Ціни</a>
+          <a href="contacts.html" class="nav-link">Контакти</a>
+          <a href="tel:+380988880990" class="nav-link" style="color: var(--color-white)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 6px; display: inline-block; vertical-align: text-bottom;">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>+38 098 888 09 90
+          </a>
+        </div>
+        <button class="mobile-menu-btn block lg:hidden" aria-label="Menu">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="relative" style="height: 70vh; min-height: 500px; background-color: var(--color-black); overflow: hidden;">
+      <img src="assets/service_artistic_restoration_1773850731823.png" alt="Caries Treatment" class="w-full h-full object-cover" style="opacity: 0.5;">
+      <div class="container relative z-10 h-full flex flex-col justify-center items-start text-white">
+        <h1 class="text-5xl md:text-7xl font-display mb-8 reveal" style="font-weight: 300; letter-spacing: -0.02em;">ЛІКУВАННЯ<br>КАРІЄСУ</h1>
+        <a href="#consultation" class="btn btn-primary reveal reveal-delay-1" style="background-color: white; color: black; padding: 1.25rem 2.5rem; font-size: 1rem;">Записатися на прийом</a>
+      </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="container breadcrumb reveal">
+      <a href="index.html">Головна</a> / <a href="services.html">Послуги</a> / <span>Лікування карієсу</span>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container py-8 reveal reveal-delay-1">
+      <div class="max-w-4xl">
+        <p class="text-lg leading-relaxed mb-12">
+          Карієс – одна з найпоширеніших стоматологічних проблем, яка за відсутності своєчасного лікування може призвести до руйнування зуба та серйозних ускладнень. У клініці Aurora Dental ми пропонуємо лікування карієсу з використанням сучасних методів та матеріалів, що дозволяє швидко та безболісно відновити пошкоджений зуб та запобігти подальшому розвитку захворювання.
+        </p>
+
+        <section class="service-content">
+          <h2>ЩО ТАКЕ КАРІЄС І ЧОМУ ВАРТО ЙОГО ЛІКУВАТИ?</h2>
+          <p>
+            Карієс – це процес руйнування твердих тканин зуба, спричинений впливом бактерій, що накопичуються на зубах у вигляді нальоту. Без лікування карієс може прогресувати, вражаючи дедалі глибші шари зуба, що може призвести до запалення пульпи (нерва) і навіть необхідності видалення зуба.
+          </p>
+          <h3>Лікування карієсу важливе з таких причин:</h3>
+          <ul>
+            <li>Своєчасне лікування карієсу допомагає зберегти природні зуби та запобігти їх подальшому руйнуванню.</li>
+            <li>Нелікований карієс може спричиняти біль та дискомфорт, особливо на пізніх стадіях, коли руйнування зуба стає значним.</li>
+            <li>Лікування карієсу допоможе підтримувати загальне здоров'я порожнини рота та запобігати розвитку більш серйозних стоматологічних захворювань.</li>
+          </ul>
+
+          <h2>ЯК ПРОХОДИТЬ ЛІКУВАННЯ КАРІЄСУ В КЛІНІЦІ?</h2>
+          <ul>
+            <li>Лікар-стоматолог проводить огляд ротової порожнини, робить рентгенівські знімки (при необхідності) і оцінює ступінь ушкодження зуба карієсом.</li>
+            <li>Перед початком процедури пацієнту вводиться місцева анестезія, щоб виключити будь-які болючі відчуття.</li>
+            <li>Лікар акуратно видаляє каріозні тканини з використанням спеціальних інструментів, зберігаючи здорові тканини зуба.</li>
+            <li>Після видалення карієсу зуб заповнюється композитним матеріалом, який відновлює його форму та функцію. Матеріал підбирається під колір зуба і твердне під дією спеціальної лампи.</li>
+            <li>Після пломбування зуба поверхня реставрації шліфується та полірується для досягнення ідеальної гладкості та естетики.</li>
+          </ul>
+          <p>
+            У клініці Aurora Dental ми пропонуємо лікування карієсу з використанням найсучасніших технологій та матеріалів. Наші лікарі мають великий досвід у лікуванні карієсу і завжди запропонують індивідуальний підхід до кожного пацієнта, гарантуючи безболісність та високу якість лікування.
+          </p>
+
+          <h2 class="mt-20">ПОСЛУГИ ТА ЦІНИ</h2>
+          <table class="price-table">
+            <tr>
+              <td>Фотополімерна реставрація 1/2 зуба</td>
+              <td>2 500 грн.</td>
+            </tr>
+            <tr>
+              <td>Фотополімерна реставрація 1/3 зуба</td>
+              <td>2 200 грн.</td>
+            </tr>
+            <tr>
+              <td>Фотополімерна реставрація більше 2/3 зуба</td>
+              <td>3 000 грн.</td>
+            </tr>
+          </table>
+
+          <h2 class="mt-20">ЛІКАРІ</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mt-8">
+            <div class="doctor-mini-card">
+              <img src="assets/doctor_female_3.png" alt="Бровкіна Любов Юріївна">
+              <h4>Бровкіна Любов Юріївна</h4>
+              <p>Лікар-стоматолог</p>
+            </div>
+            <div class="doctor-mini-card">
+              <img src="assets/doctor_male_3.png" alt="Антоненко Андрій Володимирович">
+              <h4>Антоненко Андрій Володимирович</h4>
+              <p>Лікар-ортодонт</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- CTA Banner -->
+        <div class="consultation-cta reveal">
+          <h2 class="text-3xl md:text-4xl font-display mb-4" style="color: white; margin-top: 0;">ПРОФЕСІЙНА<br>КОНСУЛЬТАЦІЯ</h2>
+          <p class="text-white opacity-80 mb-8 max-w-md mx-auto">Розпочніть шлях до ідеальної посмішки. Запишіться на консультацію з лікарем-стоматологом прямо зараз!</p>
+          <a href="#consultation" class="btn btn-primary" style="background-color: black; color: white; border-color: black;">Записатися на консультацію</a>
+        </div>
+      </div>
+    </main>
+
+    <section id="consultation" class="bg-dark text-white pt-24 pb-24">
+      <div class="container">
+        <div class="grid md:grid-cols-2 gap-16" style="align-items:center">
+          <div class="reveal">
+            <h2 class="section-title" style="text-align:left;color:white">ОНЛАЙН ЗАПИС</h2>
+            <p class="text-gray-400 mt-4" style="max-width:400px">Залиште свої контакти і наш менеджер зв'яжеться з вами для підтвердження запису.</p>
+          </div>
+          <div class="bg-white text-black p-8 reveal reveal-delay-1" style="border-radius:var(--radius-2xl)">
+            <form onsubmit="event.preventDefault(); alert('Success!');">
+              <div class="form-group">
+                <input type="text" class="form-input" placeholder="Ваше ім'я" required />
+              </div>
+              <div class="form-group">
+                <input type="tel" class="form-input" placeholder="Ваш телефон" required />
+              </div>
+              <button type="submit" class="btn btn-primary w-full" style="padding:1rem">Відправити</button>
+              <p class="text-xs text-center text-gray-500 mt-4">Натискаючи кнопку, ви даєте згоду на обробку персональних даних</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-black-light text-white py-16">
+      <div class="container grid md:grid-cols-4 gap-12">
+        <div>
+          <a href="index.html" class="nav-logo text-white mb-6 block">
+            Aurora Dental
+          </a>
+          <p class="text-sm text-gray-500 mb-8">Стоматологія Aurora Dental у Києві</p>
+          <div class="flex gap-4">
+            <!-- Social Icons placeholders -->
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title mb-6">Наша клініка</h4>
+          <ul class="footer-nav space-y-4">
+            <li><a href="index.html#about" class="text-gray-400 hover:text-white">Про нас</a></li>
+            <li><a href="pricing.html" class="text-gray-400 hover:text-white">Ціни</a></li>
+            <li><a href="doctors.html" class="text-gray-400 hover:text-white">Лікарі</a></li>
+            <li><a href="services.html" class="text-gray-400 hover:text-white">Послуги</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title mb-6">Контакти</h4>
+          <p class="text-gray-400 mb-4">+38 (098) 888 09 90</p>
+          <h4 class="footer-title mt-8 mb-4">Часи роботи</h4>
+          <p class="text-sm text-gray-500">Пн - Пт: 09:00 - 19:00</p>
+          <p class="text-sm text-gray-500">Сб - Нд: 09:00 - 19:00</p>
+        </div>
+        <div>
+          <h4 class="footer-title mb-6">Адреса клініки</h4>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            Стоматологія Aurora Dental у Києві<br>
+            (Голосіївський проспект, 76)
+          </p>
+        </div>
+      </div>
+      <div class="container border-t border-gray-800 mt-16 pt-8 text-center text-xs text-gray-500">
+        © 2026. Всі права захищені
+      </div>
+    </footer>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/gsap-animations.js"></script>
+  </body>
+</html>
